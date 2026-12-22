@@ -4,9 +4,10 @@ Writeups from the [TryHackMe SOC Simulator](https://tryhackme.com/soc-sim), wher
 
 Each scenario documents the attack chain, how I triaged every alert type, my results, and what I'd do to improve as a SOC analyst in the future.
 
-| Scenario | Difficulty | Result | Writeup |
-|---|---|---|---|
-| Phishing Unfolding | Medium | Passed, breach prevented | [Read](phishing-unfolding/phishing-unfolding-writeup.md) |
+| Scenario                                                     | Difficulty | Result                                          | Writeup                                                  |
+| ------------------------------------------------------------ | ---------- | ----------------------------------------------- | -------------------------------------------------------- |
+| Phishing Unfolding                                           | Medium     | Passed, breach prevented                        | [Read](phishing-unfolding/phishing-unfolding-writeup.md) |
+| Account-Blocked Credential Harvest (Phishing Email Analysis) | Medium     | True Positive -IOCs extracted, reputation-clean | [Read](phishing-gcs-credential-harvest/writeup.md)       |
 
 ## My Triage Approach
 
@@ -35,26 +36,33 @@ flowchart TD
 ```
 
 ### 1. Read the SOC handover notes
+
 Handover notes provide business context that decides whether activity is normal, such as a marketing campaign that explains a flood of themed emails, or a reminder to update closed reports when they turn out to be linked to a later incident.
 
 ### 2. Review the alert queue
+
 I scan the queue for patterns: repeated rule names, repeated hosts, and clusters of alerts in a short time window.
 
 ### 3. Take ownership of the earliest, highest-severity alert
+
 Working oldest-first within severity preserves the attack timeline, so early-stage activity (delivery, execution) is understood before later stages (collection, exfiltration).
 
 ### 4. Read the detection rule and alert details
+
 I compare what the rule is looking for against what actually triggered it: process and parent names, command line, file path, sender and recipient, attachment.
 
 ### 5. Check threat intelligence
+
 If the alert contains hashes, URLs, IPs, or domains, I check their reputation in the simulator's threat intel tool before going further.
 
 ### 6. Investigate in Splunk
+
 - **Baseline:** does this behavior happen on other hosts, or repeatedly on this one?
 - **Host timeline:** what else happened on the host before and after the alert?
 - **Pivot:** follow the user, host, process ID, or sender into related events.
 
 ### 7. Write the case report
+
 Every report is written so that an analyst who has never seen the alert can understand it:
 
 | Section | Content |
@@ -71,4 +79,5 @@ Every report is written so that an analyst who has never seen the alert can unde
 | **Recommendations** | Containment steps for TPs, detection tuning for FPs |
 
 ### 8. Decide on escalation
+
 Not every true positive needs escalation. I escalate when the activity shows real impact or risk: confirmed compromise, attacker control of a host, access to sensitive data, or exfiltration. A true positive with no impact (for example, a blocked attempt) can be closed with a documented reason. False positives are closed with a detection tuning recommendation.

@@ -4,10 +4,10 @@ Writeups from the [TryHackMe SOC Simulator](https://tryhackme.com/soc-sim), wher
 
 Each scenario documents the attack chain, how I triaged every alert type, my results, and what I'd do to improve as a SOC analyst in the future.
 
-| Scenario                                                     | Difficulty | Result                                          | Writeup                                                  |
-| ------------------------------------------------------------ | ---------- | ----------------------------------------------- | -------------------------------------------------------- |
-| Phishing Unfolding                                           | Medium     | Passed, breach prevented                        | [Read](phishing-unfolding/phishing-unfolding-writeup.md) |
-| Account-Blocked Credential Harvest (Phishing Email Analysis) | Medium     | True Positive -IOCs extracted, reputation-clean | [Read](phishing-gcs-credential-harvest/writeup.md)       |
+| Scenario                                                     | Difficulty | Result                                           | Writeup                                                  |
+| ------------------------------------------------------------ | ---------- | ------------------------------------------------ | -------------------------------------------------------- |
+| Phishing Unfolding                                           | Medium     | Passed, breach prevented                         | [Read](phishing-unfolding/phishing-unfolding-writeup.md) |
+| Account-Blocked Credential Harvest (Phishing Email Analysis) | Medium     | True Positive (IOCs extracted, reputation-clean) | [Read](phishing-gcs-credential-harvest/writeup.md)       |
 
 ## My Triage Approach
 

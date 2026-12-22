@@ -24,18 +24,20 @@ Full intrusion reconstructions in Elastic / Kibana, following an attack chain ac
 
 ## Writeups
 
-| Scenario | Type | Difficulty | Key techniques | Result | Link |
-|---|---|---|---|---|---|
-| Phishing Unfolding | Alert Triage | Medium | T1566.001, T1059.001, T1048.003 | Passed, breach prevented | [Read](alert-triage/phishing-unfolding/phishing-unfolding-writup.md) |
-| Health Hazard | Threat Hunt | Easy | T1195.002, T1059.001, T1547.001 | Hypothesis proven, 322 pts | [Read](threat-hunts/health-hazard/HealthHazard.md) |
-| Hunt Me II: Typo Squatters | Intrusion Analysis | — | T1204.002, T1003.001, T1550.002, T1003.006 | Full chain reconstructed | [Read](intrusion-analysis/hunt-me-2-typo-squatters/hunt-me-2-typo-squatters.md) |
+| Scenario                   | Type               | Difficulty | Key techniques                             | Result                     | Link                                                                            |
+| -------------------------- | ------------------ | ---------- | ------------------------------------------ | -------------------------- | ------------------------------------------------------------------------------- |
+| Phishing Unfolding         | Alert Triage       | Medium     | T1566.001, T1059.001, T1048.003            | Passed, breach prevented   | [Read](alert-triage/phishing-unfolding/phishing-unfolding-writeup.md)           |
+| Health Hazard              | Threat Hunt        | Easy       | T1195.002, T1059.001, T1547.001            | Hypothesis proven, 322 pts | [Read](threat-hunts/health-hazard/HealthHazard.md)                              |
+| Hunt Me II: Typo Squatters | Intrusion Analysis | Medium     | T1204.002, T1003.001, T1550.002, T1003.006 | Full chain reconstructed   | [Read](intrusion-analysis/hunt-me-2-typo-squatters/hunt-me-2-typo-squatters.md) |
 
 ---
 
 ## Tools & Skills
+
 **SIEM:** Splunk (SPL), Elastic / Kibana (KQL) · **Telemetry:** Sysmon, Windows Security logs, email logs · **Frameworks:** MITRE ATT&CK, Diamond Model · **Skills:** alert triage, threat hunting, attack-chain reconstruction, Base64/DNS exfiltration analysis, pass-the-hash and DCSync analysis, LSASS dump analysis, incident reporting
 
 ## About Me
+
 - **BS Computer Science (Cybersecurity concentration)**, University of Delaware
 - **CompTIA Security+**
 - **CompTIA CySA+**

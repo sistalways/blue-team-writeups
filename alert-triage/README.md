@@ -6,7 +6,7 @@ Each scenario documents the attack chain, how I triaged every alert type, my res
 
 | Scenario | Difficulty | Result | Writeup |
 |---|---|---|---|
-| Phishing Unfolding | Medium | Passed, breach prevented | [Read](phishing-unfolding/phishing-unfolding-writup.md) |
+| Phishing Unfolding | Medium | Passed, breach prevented | [Read](phishing-unfolding/phishing-unfolding-writeup.md) |
 
 ## My Triage Approach
 

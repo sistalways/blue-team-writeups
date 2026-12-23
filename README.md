@@ -31,11 +31,17 @@ Full intrusion reconstructions in Elastic / Kibana, following an attack chain ac
 | Health Hazard                                                | Threat Hunt        | Easy       | T1195.002, T1059.001, T1547.001            | Hypothesis proven, 322 pts | [Read](threat-hunts/health-hazard/HealthHazard.md)                              |
 | Hunt Me II: Typo Squatters                                   | Intrusion Analysis | Medium     | T1204.002, T1003.001, T1550.002, T1003.006 | Full chain reconstructed   | [Read](intrusion-analysis/hunt-me-2-typo-squatters/hunt-me-2-typo-squatters.md) |
 
+## Tools
+
+| Tool | What it does | Link |
+|---|---|---|
+| IOC Enrichment | Enriches IPs, domains, URLs, and hashes against AbuseIPDB and VirusTotal; refangs/defangs automatically | [tools/ioc-enrichment](tools/ioc-enrichment/README.md) |
+
 ---
 
 ## Tools & Skills
 
-**SIEM:** Splunk (SPL), Elastic / Kibana (KQL) · **Telemetry:** Sysmon, Windows Security logs, email logs · **Frameworks:** MITRE ATT&CK, Diamond Model · **Skills:** alert triage, threat hunting, attack-chain reconstruction, Base64/DNS exfiltration analysis, pass-the-hash and DCSync analysis, LSASS dump analysis, incident reporting, email header analysis, SPF/DKIM/DMARC interpretation, IOC enrichment (AbuseIPDB / urlscan / VirusTotal)
+**SIEM:** Splunk (SPL), Elastic / Kibana (KQL) · **Telemetry:** Sysmon, Windows Security logs, email logs · **Frameworks:** MITRE ATT&CK, Diamond Model · **Skills:** alert triage, threat hunting, attack-chain reconstruction, Base64/DNS exfiltration analysis, pass-the-hash and DCSync analysis, LSASS dump analysis, incident reporting, email header analysis, SPF/DKIM/DMARC interpretation, IOC enrichment (AbuseIPDB / urlscan / VirusTotal), Python, API automation
 
 ## About Me
 

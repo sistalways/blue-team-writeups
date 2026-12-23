@@ -1,0 +1,6 @@
+# Day 1 phishing IOCs (defanged) - from the Account-Blocked Credential Harvest writeup.
+# The script refangs these automatically before querying.
+46.20.156[.]204
+dg8f.scopemedia[.]my.id
+scopemedia[.]my.id
+hxxps://storage.googleapis[.]com/uniqueswse/erkermcsdasda.html

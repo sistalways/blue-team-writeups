@@ -1,0 +1,2 @@
+# ioc_enrich.py uses only the Python 3 standard library (urllib, json, argparse).
+# No third-party packages required. Python 3.8+.

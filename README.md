@@ -39,7 +39,7 @@ Full intrusion reconstructions in Elastic / Kibana, following an attack chain ac
 
 ---
 
-## Tools & Skills
+## Skills
 
 **SIEM:** Splunk (SPL), Elastic / Kibana (KQL) · **Telemetry:** Sysmon, Windows Security logs, email logs · **Frameworks:** MITRE ATT&CK, Diamond Model · **Skills:** alert triage, threat hunting, attack-chain reconstruction, Base64/DNS exfiltration analysis, pass-the-hash and DCSync analysis, LSASS dump analysis, incident reporting, email header analysis, SPF/DKIM/DMARC interpretation, IOC enrichment (AbuseIPDB / urlscan / VirusTotal), Python, API automation
 

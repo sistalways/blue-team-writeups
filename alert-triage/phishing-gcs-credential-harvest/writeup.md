@@ -58,7 +58,6 @@ I enriched all three indicators. Every source came back clean, which is itself t
 
 **Takeaway:** reputation is a supporting signal, not a verdict. This email passed authentication and had a clean reputation on every indicator, yet the header analysis (auth passing for an unrelated throwaway domain, display-name spoofing, HELO/rDNS mismatch, a credential page on raw cloud storage, and urgency) made the verdict obvious.
 
-> Automated with the [IOC enrichment tool](../../tools/ioc-enrichment/README.md).
 
 > **Automated re-check (next day).** Re-running the same indicators through the [IOC enrichment tool](../../tools/ioc-enrichment/README.md) returned a shifted picture: VirusTotal now flags the payload URL as malicious (5/93 engines) and the sending IP as suspicious, while AbuseIPDB still shows the IP at 0%. Engines that had not classified the campaign at triage time had done so within a day. This is reputation catching up, and it confirms the point: the time to catch this was at triage, on the headers and behavior, not by waiting for reputation to agree.
 
